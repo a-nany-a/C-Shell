@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/ananyabelakoppa/Desktop/mini-project1/c-shell/src",
+      "program": "/Users/ananyabelakoppa/Desktop/mini-project1/c-shell/src/build/Debug/outDebug"
+    }
+  ]
+}
