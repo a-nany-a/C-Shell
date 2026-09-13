@@ -36,8 +36,18 @@ int main()
             continue;
         }
 
-        if (!run_builtin(&tokens, &state)) {
-            execute(&tokens);
+        Token *curr = tokens.head;
+        while(curr!=NULL){
+        TokenList ptr;
+        ptr.head = curr;    
+        if (curr != NULL && curr->type == TOKEN_SEMI) {
+        curr = curr->next;}
+        int flag=0;
+        if (!run_builtin(&ptr, &state)) {
+            flag=execute(&ptr); 
+        }
+        if(flag==-1)break;//command not found
+        curr = curr->next;
         }
         free_tokens(&tokens);
     }
