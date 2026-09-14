@@ -1,0 +1,5 @@
+pid,arrival,first_run,completion,cpu_ticks,waiting_ticks
+4,7,7,23,2,8
+5,7,7,42,7,20
+6,7,8,54,16,20
+7,7,9,64,20,21

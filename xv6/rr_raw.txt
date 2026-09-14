@@ -1,0 +1,13 @@
+qemu-system-riscv64 -machine virt -bios none -kernel kernel/kernel -m 128M -smp 1 -nographic -global virtio-mmio.force-legacy=false -drive file=fs.img,if=none,format=raw,id=x0 -device virtio-blk-device,drive=x0,bus=virtio-mmio-bus.0
+
+xv6 kernel is booting
+
+init: starting sh
+$ schedulertest
+STAT 4 7 7 19 0 6
+STAT 5 7 7 39 8 14
+STAT 6 7 8 50 12 15
+STAT 7 7 9 62 19 17
+schedulertest: done
+$ QEMU: Terminated
+
